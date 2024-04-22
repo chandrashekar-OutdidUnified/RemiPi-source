@@ -1,0 +1,12 @@
+[Unit]
+Description=start bt
+Before=myir.service
+
+[Service]
+Type=forking
+ExecStart=/bin/sh /usr/bin/bt.sh
+
+[Install]
+WantedBy=multi-user.target
+Alias=bt.service
+

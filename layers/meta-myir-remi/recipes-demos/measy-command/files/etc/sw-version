@@ -1,0 +1,7 @@
+model        Remi Pi
+version      V1.0.0
+bootloader   2021.10
+kernel       5.10.83
+rootfs       3.1.20
+app          2.0
+time         202402020912
