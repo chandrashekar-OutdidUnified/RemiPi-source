@@ -1,0 +1,8 @@
+build/
+build-rzg2ul-myir/
+tmp/
+sstate-cache/
+*.tar.gz
+*.tar.bz2
+*.o
+*.bin
